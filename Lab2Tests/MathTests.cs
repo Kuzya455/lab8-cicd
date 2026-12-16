@@ -11,7 +11,7 @@ namespace Lab2Tests
     [TestFixture]
     public class AbsTest
     {
-        [TestCase(5, 6)]
+        [TestCase(5, 5)]
         [TestCase(-5, 5)]
         [TestCase(0, 0)]
         [TestCase(-0.25, 0.25)]
