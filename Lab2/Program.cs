@@ -52,7 +52,7 @@ namespace Lab2
 
             while (abs(t) > eps)
             {
-                t *= -x * x / ((2 * n - 1) * (2 * n));
+                t *= -x * x / ((2 * n + 1) * (2 * n));
                 sum += t;
                 n++;
 
